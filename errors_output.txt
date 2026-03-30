@@ -1,0 +1,5 @@
+2024-01-15 08:30:06 [ERROR] 数据库连接超时 - Connection refused
+2024-01-15 08:30:08 [ERROR] 数据库连接失败，重试次数: 1
+2024-01-15 08:30:12 [ERROR] NullPointerException at com.example.UserService.getUser(UserService.java:45)
+2024-01-15 08:30:15 [ERROR] 数据库查询失败: Table 'orders' doesn't exist
+2024-01-16 09:00:03 [ERROR] 配置文件加载失败，使用默认配置
