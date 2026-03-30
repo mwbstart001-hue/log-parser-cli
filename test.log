@@ -1,0 +1,50 @@
+2024-01-15 08:30:45 INFO Application started successfully
+2024-01-15 08:31:12 DEBUG Loading configuration from /etc/app/config.yml
+2024-01-15 08:31:15 INFO Database connection established
+2024-01-15 08:32:01 ERROR Failed to connect to remote server: Connection timeout
+2024-01-15 08:32:05 WARN Retrying connection attempt 1/3
+2024-01-15 08:32:30 ERROR Connection failed after 3 attempts
+2024-01-15 08:33:00 INFO Fallback to local cache mode
+2024-01-15 09:15:22 DEBUG Processing request ID: 12345
+2024-01-15 09:15:23 INFO User login successful: user@example.com
+2024-01-15 09:20:45 ERROR Database query failed: Table 'users' not found
+2024-01-15 09:21:00 CRITICAL System memory usage exceeded 90%
+2024-01-15 09:21:30 WARN Memory cleanup initiated
+2024-01-15 09:22:00 INFO Memory usage back to normal: 45%
+2024-01-15 10:05:12 DEBUG Cache hit ratio: 85%
+2024-01-15 10:30:00 INFO Scheduled backup started
+2024-01-15 10:35:45 ERROR Backup failed: Insufficient disk space
+2024-01-15 10:36:00 WARN Disk space warning: only 2GB remaining
+2024-01-15 11:00:00 INFO Daily report generated
+2024-01-15 11:30:22 ERROR Exception in thread "main": NullPointerException
+2024-01-15 11:31:00 FATAL Application crash detected
+2024-01-15 11:32:00 INFO Auto-restart initiated
+2024-01-15 12:00:00 INFO Application restarted successfully
+2024-01-15 13:15:30 DEBUG API request: GET /api/v1/users
+2024-01-15 13:15:31 INFO API response: 200 OK
+2024-01-15 14:20:00 ERROR Network timeout while fetching data
+2024-01-15 14:21:00 WARN Connection pool exhausted
+2024-01-15 15:00:00 INFO Maintenance window started
+2024-01-15 15:30:00 INFO Maintenance completed
+2024-01-16 08:00:00 INFO Application startup
+2024-01-16 08:05:00 DEBUG Configuration reloaded
+2024-01-16 09:00:00 ERROR Authentication failed for user: admin
+2024-01-16 09:01:00 WARN Multiple failed login attempts detected
+2024-01-16 10:00:00 INFO Peak traffic handled: 1000 req/s
+2024-01-16 11:30:00 ERROR Database connection lost
+2024-01-16 11:31:00 CRITICAL Failover to backup database
+2024-01-16 11:32:00 INFO Failover completed successfully
+2024-01-16 12:00:00 DEBUG Garbage collection started
+2024-01-16 12:01:00 INFO Garbage collection completed
+2024-01-16 14:00:00 ERROR File not found: /var/log/app/access.log
+2024-01-16 15:00:00 WARN Log rotation skipped due to file lock
+2024-01-17 08:00:00 INFO New day started
+2024-01-17 09:30:00 DEBUG User session created: session_abc123
+2024-01-17 10:00:00 INFO Processing queue: 500 items
+2024-01-17 10:30:00 ERROR Queue processing failed: Invalid message format
+2024-01-17 11:00:00 WARN Queue size growing: 1000 items
+2024-01-17 12:00:00 CRITICAL Queue overflow detected
+2024-01-17 12:01:00 ERROR Messages dropped due to queue overflow
+2024-01-17 13:00:00 INFO Queue processing resumed
+2024-01-17 14:00:00 DEBUG Performance metrics collected
+2024-01-17 15:00:00 INFO Daily summary: 5000 requests processed
